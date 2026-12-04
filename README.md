@@ -10,6 +10,6 @@ chemin vers le fichier virtuel : /dev/loop0
 
 <img width="432" height="306" alt="image" src="https://github.com/user-attachments/assets/90c420cf-99c4-46f7-b20a-4980fdd70c36" />
 
-$(MAKE) -C $(KERNEL_SOURCE) M=$(PWD) ARCH=$(ARCH) CROSS-COMPILE=$(CROSS_COMPILE)
+<img width="756" height="460" alt="image" src="https://github.com/user-attachments/assets/6192242a-355c-422c-a5c9-8e3df672b418" />
 
 <img width="501" height="124" alt="image" src="https://github.com/user-attachments/assets/cca378da-290f-4e7f-8bb7-0953cc02084c" />
