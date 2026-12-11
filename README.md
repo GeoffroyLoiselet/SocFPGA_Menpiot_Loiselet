@@ -25,3 +25,9 @@ chemin vers le fichier virtuel : /dev/loop0
 <img width="736" height="528" alt="image" src="https://github.com/user-attachments/assets/65a9fb1b-88e9-4b28-905d-31e3a268ac89" />
 
 <img width="957" height="169" alt="image" src="https://github.com/user-attachments/assets/03a1834d-a75c-4624-9975-b4513c3914b9" />
+
+<img width="748" height="483" alt="image" src="https://github.com/user-attachments/assets/defd1e3c-30be-4231-8c06-7b05c913562c" />
+
+<img width="952" height="193" alt="image" src="https://github.com/user-attachments/assets/103b6d3e-4a7d-4ea2-9afa-e1c5ad5eb7aa" />
+
+<img width="953" height="167" alt="image" src="https://github.com/user-attachments/assets/2ce9783b-f2e0-400e-aded-b6dbf4958ecb" />
